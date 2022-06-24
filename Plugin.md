@@ -2,7 +2,7 @@
 
 ## Methods
 ### **__construct**
-* Args: (api (ServerAPI), server = false)
+* Args: (ServerAPI $api, $server = false)
 > server - 
 ### **init**
 * Args: None
