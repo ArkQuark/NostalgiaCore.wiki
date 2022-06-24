@@ -18,3 +18,6 @@
 ### **pluginsPath**
 * Args: None
 * Return: String - returns a folder where all plugins
+### **configPath**
+* Args: Plugin $plugin
+* Return: String - returns a config folder for $plugin 
