@@ -17,7 +17,7 @@
 * Get a plugin 
 ### **pluginsPath**
 * Args: None
-* Return: String - returns a folder where all plugins
+* Return: String - returns a plugins folder
 ### **configPath**
 * Args: Plugin $plugin
 * Return: String - returns a config folder for $plugin 
