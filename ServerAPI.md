@@ -8,7 +8,8 @@
 ServerAPI::request();
 ```
 ### **addHandler**
-* Args: (event<String>, handler<Array>, priority<int> = 5) // event - [[name of event | Events]], priority - optional value
+* Args: (event<String>, handler<Array>, priority<int> = 5)
+> event - [[name of the event | Events]], priority - optional value
 * Returns: None
 ```
 addHandler("player.block.break", array($this, "handleEvent"));
