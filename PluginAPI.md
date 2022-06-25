@@ -10,14 +10,16 @@
 * Args: None
 * Return: Array - a list of plugins on server
 ### **load**
-* Args: $file
-* Loading a plugin
+* Args: file\<File>
+* Return: Boolean
+* Loads a plugin from file
 ### **get**
-* Args: $identifier
-* Get a plugin 
+* Args: $identifier<Plugin>
+* Return: Plugin or False
+* Gets a plugin
 ### **pluginsPath**
 * Args: None
-* Return: String - returns a plugins folder
+* Return: String - path to the plugins folder
 ### **configPath**
 * Args: Plugin $plugin
-* Return: String - returns a config folder for $plugin 
+* Return: String - path to the config folder for $plugin
