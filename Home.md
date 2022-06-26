@@ -5,4 +5,4 @@
 ## API Reference (WIP)
 * [[ServerAPI]]
 * [[PluginAPI]]
-
+* [[ConsoleAPI]]
