@@ -9,7 +9,8 @@
 ### **__destruct**
 * Args: None
 
-Examples:
+
+## Examples:
 ```
 class DummyPlugin implements Plugin{
 	public function __construct(ServerAPI $api, $server = false){	
