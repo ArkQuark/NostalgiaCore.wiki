@@ -8,13 +8,17 @@
 ServerAPI::request();
 ```
 ### **addHandler**
-* Args: (event<String>, handler<Array>, priority<int> = 5)
-> event - [[name of the event | Events]], priority - optional value
+* Args: (event, handler, priority = 5)
+> **event** - *[[name of the event | Events]]*, **handler** - *Array*, **priority** - optional value, *Integer*
 * Returns: None
 ```
 addHandler("player.block.break", array($this, "handleEvent"));
 addHandler("player.quit", array($this, "handleEvent"), 1);
 ```
+
+### **schedule**
+* Args: (delay, callback, data = array(), repeat = false, eventName = "server.schedule")
+> **delay** - *Integer*, **callback** - *callable*, **data** - optional value, *Array*, **repeat** - optional value, *Boolean*, **eventName** - optional value, *[[name of the event | Events]]*
 ### 
 ## Variables
 ### **console**
