@@ -19,6 +19,7 @@ addHandler("player.quit", array($this, "handleEvent"), 1);
 ### **schedule**
 * Args: (delay, callback, data = array(), repeat = false, eventName = "server.schedule")
 > **delay** - *Integer*, **callback** - *callable*, **data** - optional value, *Array*, **repeat** - optional value, *Boolean*, **eventName** - optional value, *[[name of the event | Events]]*
+* Returns: counter of scheduled event + 1
 ### 
 ## Variables
 ### **console**
