@@ -1,7 +1,10 @@
 # PluginAPI
 
 ## Classes
-### [[Plugin]]
+### interface [[Plugin]]
+### interface [[OtherPluginRequirement]]
+### RequiredPluginEntry
+* RequiredPluginEntry - Use this as object of [[requirements array|OtherPluginRequirement]]
 ### DummyPlugin
 * DummyPlugin - a plugin with nothing in it.
 
