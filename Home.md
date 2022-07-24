@@ -6,3 +6,4 @@
 * [[ServerAPI]]
 * [[PluginAPI]]
 * [[ConsoleAPI]]
+* [[QueryAPI]]
