@@ -22,6 +22,10 @@ addHandler("player.quit", array($this, "handleEvent"), 1);
 * Returns: counter of scheduled event + 1
 ### 
 ## Variables
+### **queryAPI**
+* contains instance of [[QueryAPI]]
+### **query**
+* contains instance of QueryHandler
 ### **console**
 * contains instance of [[ConsoleAPI]]
 ### **level**
