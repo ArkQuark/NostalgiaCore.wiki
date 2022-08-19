@@ -7,3 +7,4 @@
 * [[PluginAPI]]
 * [[ConsoleAPI]]
 * [[QueryAPI]]
+* [[TileAPI]]
