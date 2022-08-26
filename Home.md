@@ -3,8 +3,9 @@
 ## Guides
 * [[How to run a server | How-to-run-a-server]]
 ## API Reference (WIP)
-* [[ServerAPI]]
-* [[PluginAPI]]
 * [[ConsoleAPI]]
+* [[PlayerAPI]]
+* [[PluginAPI]]
 * [[QueryAPI]]
+* [[ServerAPI]]
 * [[TileAPI]]
