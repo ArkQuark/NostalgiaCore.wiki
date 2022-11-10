@@ -28,19 +28,45 @@
 ## player.block.activate
 ## player.block.touch
 ## player.chat
+### Data
+> player
+* class instanceof Player
+> message
+* message to send
 ## player.connect
 ## player.container.slot
+> tile
+*
+> slot
+* slot id
+> offset
+* 
+> slotdata
+* 
+> itemdata
+* class instanceof Item
+> player
+* class instanceof Player
 ## player.craft
 ## player.death
 ## player.drop
+### Data
+> eid
+* id pf entity
+> unknown
+*
+> item
+* id of item
+> player
+* class instanceof Player
 ## player.equipment.change
 ## player.flying
 ## player.gamemode.change
 ## player.interact
 ### Data
-> target - int
+> target
 * 
-> eid - int
+> eid
 *
 > action
 * Action ID. Hold: 1, Attack: 2, Exit Vehicle: 3
@@ -53,7 +79,11 @@
 ## player.offline.get
 ## player.offline.save
 ## player.respawn
+### Data
+* class instanceof Player
 ## player.spawn
+### Data
+* class instanceof Player
 ## player.teleport
 ## player.teleport.level
 ## player.quit
@@ -62,6 +92,11 @@
 # Entity Events
 ## entity.add
 ## entity.animate
+### Data
+> entity
+* class instanceof Entity
+> action
+* animation id
 ## entity.explosion
 ## entity.move
 ## entity.motion
