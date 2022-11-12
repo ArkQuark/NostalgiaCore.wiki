@@ -44,3 +44,5 @@ addHandler("player.quit", array($this, "handleEvent"), 1);
 * contains instance of [[PlayerAPI]]
 ### **tile**
 * contains instance of [[TileAPI]]
+### **achievement**
+* contains instance og [[AchievementAPI]]
