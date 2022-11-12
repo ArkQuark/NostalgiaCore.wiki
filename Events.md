@@ -1,7 +1,17 @@
 
 # Achievement Events
 ## achievement.grant
+### Data
+> player
+* class instanceof Player
+> achievementID
+* id of achievement
 ## achievement.broadcast
+### Data
+> player
+* class instanceof Player
+> achievementID
+* id of achievement
 
 # Tile Events
 ## tile.remove
