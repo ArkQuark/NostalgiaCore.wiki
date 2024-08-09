@@ -40,8 +40,8 @@ class ClassLoader implements IClassLoader{
 
 ## Packing the plugin to phar
 
-* If you are using some online tool(https://phar.scer.io/ like this), the plugin must be zipped, where plugin.cfg and src/ dir must be in the root of zip.
+* If you are using some online tool(https://phar-converter.github.io/ like this), the plugin must be zipped, where plugin.cfg and src/ dir must be in the root of zip.
 * If you are using eclipse, you need to enable gz compression when exporting to phar.
 
 ## Launching plugin without packing it to .phar
-* https://github.com/GameHerobrine/NostalgiaPlugins/blob/main/DevTools.php you can use this plugin.
+* https://github.com/ArkQuark/NostalgIaPlugins/blob/main/DevToolsG.php you can use this plugin.
