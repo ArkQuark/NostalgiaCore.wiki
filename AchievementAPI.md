@@ -49,7 +49,7 @@
 ### static `removeAchievement(Player player, achievementID)`
 #### Description
 * Removes the achievement from the player
-### Arguments
+#### Arguments
 * **`Player`** `player` - [[Player]] instance
 * `achievemenetID` - id of the achievement
 #### Returns
