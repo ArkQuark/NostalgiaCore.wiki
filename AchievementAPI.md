@@ -3,7 +3,7 @@
 ## Functions
 
 ### static `addAchievement(achievementID, achievementName, requires = [])`
-### Description:
+#### Description:
 * Adds some achievement
 #### Arguments:
 * `achievementID` - id of the achievement
@@ -15,7 +15,7 @@
 ***
 
 ### static `grantAchievement(Player player, achievementID)`
-### Description:
+#### Description:
 * Gives some achievement to player
 #### Arguments:
 * **`Player`** `player` - [[Player]] instance
@@ -26,7 +26,7 @@
 ***
 
 ### static `hasAchievement(Player player, achievementID)`
-### Description:
+#### Description:
 * Checks does a player have some achievement
 #### Arguments:
 * **`Player`** `player` - [[Player]] instance
@@ -36,7 +36,7 @@
 ***
 
 ### static `broadcastAchievement(Player player, achievementID)`
-### Description:
+#### Description:
 * Broadcasts the achievement to the chat.
 * If the achivement exists, the function will call [[achievement.broadcast|Events#achievement.broadcast]] event.
 #### Arguments:
@@ -47,7 +47,7 @@
 ***
 
 ### static `removeAchievement(Player player, achievementID)`
-### Description:
+#### Description:
 * Removes the achievement from the player
 ### Arguments:
 * **`Player`** `player` - [[Player]] instance
