@@ -2,32 +2,55 @@
 
 ## Functions
 
-### _static_ addAchievement
-* Args: (achievementID, achievementName, requires = [])
-> **achievementID**, **achievementName** - *string*, **requires** - *Array*
-* Returns: boolean
+### static `addAchievement(achievementID, achievementName, requires = [])`
+### Description:
+* Adds some achievement
+#### Arguments:
+* `achievementID` - id of the achievement
+* **`string`** `achievementName` - name of the achievement
+* **`array`** `requires` - array of achievement ids that are required to be unlocked for player to be able to get the achievement.
+#### Returns: 
+* `true` if the achievement was added successfully, `false` otherwise.
 
+***
 
-### _static_ grantAchievement
-* Args: (player, achievementID)
-> **player** - *class instanceof [[Player]]*, **achievementID**
-* Returns: boolean
-* Give an achievement to player
+### static `grantAchievement(Player player, achievementID)`
+### Description:
+* Gives some achievement to player
+#### Arguments:
+* **`Player`** `player` - [[Player]] instance
+* `achievemenetID` - id of the achievement
+#### Returns:
+* `true` if the achievement was granted, `false` otherwise
 
-### _static_ hasAchievement
-* Args: (player, achievementID)
-> **player** - *class instanceof [[Player]]*, **achievementID**
-* Returns: boolean
-* Check did the player earned achievement
+***
 
-### _static_ broadcastAchievement
-* Args: (player, achievementID)
-> **player** - *class instanceof [[Player]]*, **achievementID** 
-* Returns: boolean
-* Send a message that player earned achievement. Executed by **grantAchievement** method
+### static `hasAchievement(Player player, achievementID)`
+### Description:
+* Checks does a player have some achievement
+#### Arguments:
+* **`Player`** `player` - [[Player]] instance
+* `achievemenetID` - id of the achievement
+#### Returns:
+* `true` if the player has the achievement, `false` otherwise
+***
 
-### _static removeAchievement
-* Args: (player, achievementID)
-> **player** - *class instanceof [[Player]]*, **achievementID** 
-* Returns: boolean
-* Remove achievement from player
+### static `broadcastAchievement(Player player, achievementID)`
+### Description:
+* Broadcasts the achievement to the chat.
+* If the achivement exists, the function will call [[achievement.broadcast|Events#achievement.broadcast]] event.
+#### Arguments:
+* **`Player`** `player` - [[Player]] instance
+* `achievemenetID` - id of the achievement
+#### Returns:
+* `true` if the achievement exists, `false` otherwise
+***
+
+### static `removeAchievement(Player player, achievementID)`
+### Description:
+* Removes the achievement from the player
+### Arguments:
+* **`Player`** `player` - [[Player]] instance
+* `achievemenetID` - id of the achievement
+#### Returns:
+* nothing
